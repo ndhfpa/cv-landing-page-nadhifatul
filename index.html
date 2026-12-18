@@ -1,0 +1,2465 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nadhifatul Hilmy Ns — Portofolio & CV</title>
+
+    <!-- Google Fonts: Fraunces (Judul) & Plus Jakarta Sans (Isi) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* =========================================================
+       1. VARIABEL WARNA & PENGATURAN DASAR
+       ========================================================= */
+      :root {
+        --ocean-deep: #0b3c5d;
+        --ocean-mid: #1d7a9c;
+        --ocean-accent: #0f5c7d;
+        --wave-1: #a8dadc;
+        --wave-2: #cde9ec;
+        --sand-white: #f8f5ee;
+        --light-blue: #ebf5f7;
+        --card-bg: #ffffff;
+        --coral: #f4a38c;
+        --coral-hover: #ee8c70;
+        --text-dark: #102a43;
+        --text-muted: #486581;
+        --border-soft: #d9e8ec;
+        --shadow-soft: 0 10px 28px rgba(11, 60, 93, 0.04);
+        --shadow-hover: 0 16px 34px rgba(11, 60, 93, 0.08);
+        --radius-card: 18px;
+        --max-width: 1120px;
+      }
+
+      /* =========================================================
+       1B. TEMA GELAP (LAUT MALAM)
+       ========================================================= */
+      html[data-theme="dark"] {
+        --sand-white: #071a2b;
+        --light-blue: #0d263d;
+        --card-bg: #112f4b;
+        --text-dark: #eaf4f7;
+        --text-muted: #9fc2d4;
+        --border-soft: #1e496e;
+        --ocean-accent: #7dd3fc;
+        --shadow-soft: 0 10px 28px rgba(2, 10, 18, 0.35);
+        --shadow-hover: 0 16px 34px rgba(2, 10, 18, 0.5);
+      }
+
+      html[data-theme="dark"] .navbar {
+        background: rgba(4, 18, 32, 0.94);
+      }
+
+      html[data-theme="dark"] .hero {
+        background: linear-gradient(155deg, #041220 0%, #0b314d 100%);
+      }
+
+      html[data-theme="dark"] .hero-waves .wave-layer-1 {
+        fill: #14496e;
+      }
+      html[data-theme="dark"] .hero-waves .wave-layer-2 {
+        fill: #0e3552;
+      }
+      html[data-theme="dark"] .hero-waves .wave-layer-3 {
+        fill: #071a2b;
+      }
+
+      html[data-theme="dark"] .wave-divider.section-sand path {
+        fill: #0d263d;
+      }
+      html[data-theme="dark"] .wave-divider.section-blue path {
+        fill: #071a2b;
+      }
+
+      html[data-theme="dark"] .section-title,
+      html[data-theme="dark"] .skill-card h3,
+      html[data-theme="dark"] .timeline-item h3,
+      html[data-theme="dark"] .cert-group-title,
+      html[data-theme="dark"] .cert-stack-name,
+      html[data-theme="dark"] .cert-body h4,
+      html[data-theme="dark"] .project-card h3 {
+        color: #e0f2fe;
+      }
+
+      html[data-theme="dark"] .tag-hard,
+      html[data-theme="dark"] .timeline-period,
+      html[data-theme="dark"] .cert-stack-count,
+      html[data-theme="dark"] .project-tech li {
+        background: #184266;
+        color: #bae6fd;
+      }
+
+      html[data-theme="dark"] .tag-soft {
+        background: #4a2830;
+        color: #fcd5c9;
+      }
+
+      html[data-theme="dark"] .timeline-item::before {
+        border-color: var(--sand-white);
+      }
+
+      html[data-theme="dark"] .cert-stack-btn::before {
+        background: #0d253b;
+        border-color: var(--border-soft);
+      }
+
+      html[data-theme="dark"] .cert-stack-btn::after {
+        background: #0f2b44;
+        border-color: var(--border-soft);
+      }
+
+      html[data-theme="dark"] .project-note {
+        background: #0a2034;
+        color: #cbe7f5;
+      }
+
+      html[data-theme="dark"] .cert-link-btn.is-disabled {
+        background: #163652;
+        color: #87a7bd;
+      }
+
+      html[data-theme="dark"] .btn-secondary {
+        background: transparent;
+        border-color: #7dd3fc;
+        color: #bae6fd;
+      }
+
+      html[data-theme="dark"] .btn-secondary:hover,
+      html[data-theme="dark"] .btn-secondary:focus-visible {
+        background: #184266;
+        color: #ffffff;
+      }
+
+      html[data-theme="dark"] .footer {
+        background: #041220;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+
+      body {
+        font-family:
+          "Plus Jakarta Sans",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        color: var(--text-dark);
+        background-color: var(--sand-white);
+        line-height: 1.65;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1,
+      h2,
+      h3,
+      .font-display {
+        font-family: "Fraunces", Georgia, serif;
+        line-height: 1.25;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* =========================================================
+       2. MENU NAVIGASI (STICKY & RESPONSIF HP)
+       ========================================================= */
+      .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(11, 60, 93, 0.94);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        color: #ffffff;
+      }
+
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 68px;
+        gap: 16px;
+      }
+
+      .nav-brand {
+        font-family: "Fraunces", Georgia, serif;
+        font-weight: 700;
+        font-size: 1.15rem;
+        letter-spacing: 0.2px;
+        white-space: nowrap;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        list-style: none;
+      }
+
+      .nav-links a {
+        font-size: 0.92rem;
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.9);
+        padding: 6px 2px;
+        transition: color 0.2s ease;
+      }
+
+      .nav-links a:hover,
+      .nav-links a:focus-visible {
+        color: var(--coral);
+      }
+
+      .nav-toggle {
+        display: none;
+        background: transparent;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        color: #ffffff;
+        border-radius: 10px;
+        padding: 8px 10px;
+        cursor: pointer;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .theme-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        color: #ffffff;
+        border-radius: 999px;
+        width: 38px;
+        height: 38px;
+        cursor: pointer;
+        transition:
+          background-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .theme-toggle:hover,
+      .theme-toggle:focus-visible {
+        background: rgba(255, 255, 255, 0.22);
+        transform: translateY(-1px);
+      }
+
+      .theme-toggle svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .nav-toggle svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      /* =========================================================
+       3. HERO SECTION (LAUT, GELEMBUNG, FOTO BERBINGKAI, OMBAK)
+       ========================================================= */
+      .hero {
+        position: relative;
+        min-height: calc(100vh - 68px);
+        background: linear-gradient(
+          155deg,
+          var(--ocean-deep) 0%,
+          var(--ocean-mid) 100%
+        );
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        padding: 56px 0 130px;
+        overflow: hidden;
+      }
+
+      /* Gelembung air kecil */
+      .bubbles {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+        z-index: 1;
+      }
+
+      .bubble {
+        position: absolute;
+        bottom: -30px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.16);
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        animation: bubbleRise 11s ease-in infinite;
+      }
+
+      .bubble:nth-child(1) {
+        width: 12px;
+        height: 12px;
+        left: 8%;
+        animation-duration: 10s;
+        animation-delay: 0s;
+      }
+      .bubble:nth-child(2) {
+        width: 18px;
+        height: 18px;
+        left: 22%;
+        animation-duration: 13s;
+        animation-delay: 2s;
+      }
+      .bubble:nth-child(3) {
+        width: 10px;
+        height: 10px;
+        left: 41%;
+        animation-duration: 9s;
+        animation-delay: 4s;
+      }
+      .bubble:nth-child(4) {
+        width: 15px;
+        height: 15px;
+        left: 68%;
+        animation-duration: 12s;
+        animation-delay: 1s;
+      }
+      .bubble:nth-child(5) {
+        width: 11px;
+        height: 11px;
+        left: 85%;
+        animation-duration: 10.5s;
+        animation-delay: 3s;
+      }
+      .bubble:nth-child(6) {
+        width: 14px;
+        height: 14px;
+        left: 93%;
+        animation-duration: 14s;
+        animation-delay: 5s;
+      }
+
+      @keyframes bubbleRise {
+        0% {
+          transform: translateY(0) translateX(0);
+          opacity: 0;
+        }
+        15% {
+          opacity: 0.7;
+        }
+        85% {
+          opacity: 0.5;
+        }
+        100% {
+          transform: translateY(-75vh) translateX(12px);
+          opacity: 0;
+        }
+      }
+
+      .hero-grid {
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: center;
+        gap: 48px;
+      }
+
+      .hero-role {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.14);
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 0.88rem;
+        font-weight: 500;
+        margin-bottom: 18px;
+        color: #e6f4f7;
+      }
+
+      .hero-title {
+        font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+        font-weight: 700;
+        margin-bottom: 16px;
+        color: #ffffff;
+      }
+
+      .hero-tagline {
+        font-size: clamp(1rem, 1.8vw, 1.18rem);
+        color: rgba(255, 255, 255, 0.92);
+        margin-bottom: 28px;
+        max-width: 520px;
+        font-style: italic;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background-color: var(--coral);
+        color: #102a43;
+        font-weight: 700;
+        font-size: 0.98rem;
+        padding: 13px 26px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        box-shadow: 0 8px 20px rgba(11, 60, 93, 0.25);
+        transition:
+          background-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .btn-primary:hover,
+      .btn-primary:focus-visible {
+        background-color: var(--coral-hover);
+        transform: translateY(-2px);
+      }
+
+      /* Bingkai Foto Profil: Lengkung jendela di atas, ombak di bawah, garis 2 lapis */
+      .hero-photo-wrap {
+        position: relative;
+        width: 100%;
+        max-width: 310px;
+        margin: 0 auto;
+        aspect-ratio: 4 / 5;
+      }
+
+      .photo-frame {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+
+      .photo-clipped {
+        width: 100%;
+        height: 100%;
+        clip-path: url(#archWaveClip);
+        background: #145374;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+
+      .photo-clipped img,
+      .avatar-fallback {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+
+      .photo-clipped img {
+        object-fit: cover;
+        object-position: center top;
+      }
+
+      .photo-clipped img[hidden],
+      .avatar-fallback[hidden] {
+        display: none;
+      }
+
+      .photo-frame-borders {
+        position: absolute;
+        inset: -8px;
+        width: calc(100% + 16px);
+        height: calc(100% + 16px);
+        pointer-events: none;
+        z-index: 3;
+      }
+
+      /* Kucing siluet duduk di tepi bingkai foto dengan ekor menjuntai */
+      .hero-cat {
+        position: absolute;
+        right: -14px;
+        bottom: 8%;
+        width: 68px;
+        height: 76px;
+        z-index: 5;
+        pointer-events: none;
+        filter: drop-shadow(0 4px 8px rgba(11, 60, 93, 0.28));
+      }
+
+      /* Tiga Lapis Ombak SVG di bawah Hero */
+      .hero-waves {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -1px;
+        width: 100%;
+        height: 105px;
+        z-index: 4;
+        pointer-events: none;
+        overflow: hidden;
+      }
+
+      .hero-waves svg {
+        width: 108%;
+        height: 100%;
+        margin-left: -4%;
+        display: block;
+      }
+
+      .wave-layer-1 {
+        animation: waveSway 10s ease-in-out infinite alternate;
+      }
+
+      .wave-layer-2 {
+        animation: waveSwayReverse 8s ease-in-out infinite alternate;
+      }
+
+      .wave-layer-3 {
+        animation: waveSway 12s ease-in-out infinite alternate;
+      }
+
+      @keyframes waveSway {
+        0% {
+          transform: translateX(-14px);
+        }
+        100% {
+          transform: translateX(14px);
+        }
+      }
+
+      @keyframes waveSwayReverse {
+        0% {
+          transform: translateX(14px);
+        }
+        100% {
+          transform: translateX(-14px);
+        }
+      }
+
+      /* =========================================================
+       4. SECTION UMUM & PEMISAH OMBAK ANTAR SECTION
+       ========================================================= */
+      .section {
+        position: relative;
+        padding: 72px 0;
+      }
+
+      .section-sand {
+        background-color: var(--sand-white);
+      }
+
+      .section-blue {
+        background-color: var(--light-blue);
+      }
+
+      .wave-divider {
+        line-height: 0;
+        width: 100%;
+        overflow: hidden;
+      }
+
+      .wave-divider svg {
+        display: block;
+        width: 100%;
+        height: 46px;
+      }
+
+      .section-header {
+        margin-bottom: 36px;
+      }
+
+      .section-title {
+        font-size: clamp(1.65rem, 3vw, 2.2rem);
+        color: var(--ocean-deep);
+        margin-bottom: 8px;
+      }
+
+      #sertifikat .section-title {
+        scroll-margin-top: 84px;
+      }
+
+      .section-subtitle {
+        color: var(--text-muted);
+        font-size: 0.98rem;
+      }
+
+      /* =========================================================
+       5. ABOUT SECTION
+       ========================================================= */
+      .about-box {
+        background: var(--card-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-card);
+        padding: 32px;
+        box-shadow: var(--shadow-soft);
+        max-width: 820px;
+      }
+
+      .about-box p {
+        font-size: 1.02rem;
+        color: var(--text-dark);
+      }
+
+      .about-box p + p {
+        margin-top: 14px;
+      }
+
+      /* =========================================================
+       6. SKILLS SECTION
+       ========================================================= */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+
+      .skill-card {
+        background: var(--card-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-card);
+        padding: 26px;
+        box-shadow: var(--shadow-soft);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .skill-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .skill-card h3 {
+        font-size: 1.2rem;
+        color: var(--ocean-deep);
+        margin-bottom: 16px;
+      }
+
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        list-style: none;
+      }
+
+      .tag-item {
+        padding: 8px 16px;
+        border-radius: 999px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .tag-hard {
+        background: #dceff3;
+        color: var(--ocean-deep);
+      }
+
+      .tag-soft {
+        background: #fce6df;
+        color: #6b2d1f;
+      }
+
+      /* =========================================================
+       7. ORGANISASI (TIMELINE)
+       ========================================================= */
+      .timeline {
+        position: relative;
+        padding-left: 30px;
+        max-width: 860px;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 9px;
+        top: 6px;
+        bottom: 6px;
+        width: 3px;
+        background: var(--wave-1);
+        border-radius: 999px;
+      }
+
+      .timeline-item {
+        position: relative;
+        background: var(--card-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-card);
+        padding: 24px 26px;
+        box-shadow: var(--shadow-soft);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .timeline-item:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .timeline-item + .timeline-item {
+        margin-top: 24px;
+      }
+
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        left: -28px;
+        top: 28px;
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background: var(--ocean-mid);
+        border: 3px solid var(--sand-white);
+        box-shadow: 0 0 0 2px var(--ocean-mid);
+      }
+
+      .timeline-period {
+        display: inline-block;
+        font-size: 0.84rem;
+        font-weight: 700;
+        color: var(--ocean-accent);
+        background: #e2f1f5;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 10px;
+      }
+
+      .timeline-item h3 {
+        font-size: 1.22rem;
+        color: var(--ocean-deep);
+        margin-bottom: 4px;
+      }
+
+      .timeline-role {
+        font-weight: 600;
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+      }
+
+      .timeline-list {
+        padding-left: 18px;
+        color: var(--text-dark);
+        font-size: 0.95rem;
+      }
+
+      .timeline-list li + li {
+        margin-top: 6px;
+      }
+
+      /* =========================================================
+       8. SERTIFIKAT & PELATIHAN (TUMPUKAN KARTU BERANIMASI)
+       ========================================================= */
+      .cert-expanded-stage {
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(-10px);
+        transition:
+          max-height 0.5s ease,
+          opacity 0.5s ease,
+          transform 0.5s ease,
+          margin-bottom 0.5s ease;
+        margin-bottom: 0;
+      }
+
+      .cert-expanded-stage.is-open {
+        max-height: 2600px;
+        opacity: 1;
+        transform: translateY(0);
+        margin-bottom: 36px;
+      }
+
+      .cert-expanded-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--wave-2);
+      }
+
+      .cert-expanded-header .cert-group-title {
+        margin-bottom: 0;
+      }
+
+      .cert-close-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: var(--ocean-deep);
+        color: #ffffff;
+        border: none;
+        border-radius: 999px;
+        padding: 9px 18px;
+        font-family: inherit;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition:
+          background-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .cert-close-btn:hover,
+      .cert-close-btn:focus-visible {
+        background: var(--ocean-mid);
+        transform: translateY(-2px);
+      }
+
+      .cert-stacks-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        transition: all 0.5s ease;
+      }
+
+      .cert-stacks-row.has-open {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cert-stack-btn {
+        position: relative;
+        background: transparent;
+        border: none;
+        padding: 14px 10px 10px;
+        cursor: pointer;
+        text-align: left;
+        font-family: inherit;
+        width: 100%;
+        transition:
+          transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+          opacity 0.4s ease;
+      }
+
+      .cert-stack-btn[hidden] {
+        display: none;
+      }
+
+      /* Lapisan kartu miring di belakang tumpukan */
+      .cert-stack-btn::before,
+      .cert-stack-btn::after {
+        content: "";
+        position: absolute;
+        inset: 14px 10px 10px;
+        background: #ffffff;
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-card);
+        box-shadow: 0 6px 18px rgba(11, 60, 93, 0.08);
+        transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        pointer-events: none;
+      }
+
+      .cert-stack-btn::before {
+        transform: rotate(-4deg) translate(-4px, 4px);
+        background: #f4fafb;
+        z-index: 1;
+      }
+
+      .cert-stack-btn::after {
+        transform: rotate(3.5deg) translate(5px, 2px);
+        background: #eaf4f6;
+        z-index: 2;
+      }
+
+      .cert-stack-face {
+        position: relative;
+        z-index: 3;
+        background: var(--card-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-card);
+        padding: 28px 22px;
+        min-height: 175px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+        box-shadow: var(--shadow-soft);
+        transition:
+          transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 0.5s ease,
+          border-color 0.3s ease;
+      }
+
+      .cert-stack-btn:hover .cert-stack-face,
+      .cert-stack-btn:focus-visible .cert-stack-face {
+        transform: translateY(-6px);
+        box-shadow: var(--shadow-hover);
+        border-color: var(--ocean-mid);
+      }
+
+      .cert-stack-btn:hover::before,
+      .cert-stack-btn:focus-visible::before {
+        transform: rotate(-6deg) translate(-8px, 6px);
+      }
+
+      .cert-stack-btn:hover::after,
+      .cert-stack-btn:focus-visible::after {
+        transform: rotate(5.5deg) translate(8px, 3px);
+      }
+
+      .cert-stack-btn:focus-visible {
+        outline: 3px solid var(--coral);
+        outline-offset: 4px;
+        border-radius: var(--radius-card);
+      }
+
+      .cert-stack-count {
+        display: inline-block;
+        align-self: flex-start;
+        background: #dceff3;
+        color: var(--ocean-deep);
+        font-size: 0.82rem;
+        font-weight: 700;
+        padding: 5px 12px;
+        border-radius: 999px;
+      }
+
+      .cert-stack-name {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 1.25rem;
+        color: var(--ocean-deep);
+        line-height: 1.3;
+      }
+
+      .cert-stack-hint {
+        font-size: 0.86rem;
+        font-weight: 600;
+        color: var(--ocean-accent);
+      }
+
+      .cert-group + .cert-group {
+        margin-top: 42px;
+      }
+
+      .cert-group-title {
+        font-size: 1.25rem;
+        color: var(--ocean-deep);
+        margin-bottom: 18px;
+        padding-left: 12px;
+        border-left: 4px solid var(--coral);
+      }
+
+      .cert-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .cert-expanded-stage.is-open .cert-card {
+        animation: cardSpreadIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      @keyframes cardSpreadIn {
+        from {
+          opacity: 0;
+          transform: translateY(18px) scale(0.95);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .cert-card {
+        background: var(--card-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-card);
+        overflow: hidden;
+        box-shadow: var(--shadow-soft);
+        display: flex;
+        flex-direction: column;
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .cert-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .cert-body {
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        flex: 1;
+      }
+
+      .cert-body h4 {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 1.05rem;
+        color: var(--ocean-deep);
+        line-height: 1.35;
+      }
+
+      .cert-meta {
+        font-size: 0.88rem;
+        color: var(--text-muted);
+      }
+
+      .cert-note {
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--ocean-accent);
+        margin-top: auto;
+        padding-top: 6px;
+      }
+
+      .cert-link-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 44px;
+        padding: 10px 18px;
+        margin-top: 10px;
+        align-self: flex-start;
+        border-radius: 999px;
+        background: var(--coral);
+        color: #102a43;
+        font-weight: 700;
+        font-size: 0.88rem;
+        transition:
+          background-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .cert-link-btn:hover,
+      .cert-link-btn:focus-visible {
+        background: var(--coral-hover);
+        transform: translateY(-2px);
+      }
+
+      .cert-link-btn.is-disabled {
+        background: #e2ecef;
+        color: #5c7488;
+        cursor: not-allowed;
+        pointer-events: none;
+        transform: none;
+      }
+
+      /* =========================================================
+       9. PROJECTS SECTION (DI-RENDER OLEH JAVASCRIPT)
+       ========================================================= */
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+
+      .project-card {
+        background: var(--card-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-card);
+        padding: 26px;
+        box-shadow: var(--shadow-soft);
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .project-card h3 {
+        font-size: 1.3rem;
+        color: var(--ocean-deep);
+      }
+
+      .project-desc {
+        font-size: 0.96rem;
+        color: var(--text-dark);
+      }
+
+      .project-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        list-style: none;
+      }
+
+      .project-tech li {
+        font-size: 0.8rem;
+        font-weight: 600;
+        background: #e2f1f5;
+        color: var(--ocean-deep);
+        padding: 4px 12px;
+        border-radius: 999px;
+      }
+
+      .project-note {
+        font-size: 0.86rem;
+        color: var(--text-muted);
+        background: #f7fafb;
+        border-left: 3px solid var(--wave-1);
+        padding: 8px 12px;
+        border-radius: 6px;
+      }
+
+      .project-link {
+        margin-top: auto;
+        align-self: flex-start;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 700;
+        font-size: 0.92rem;
+        color: var(--ocean-deep);
+        padding: 9px 18px;
+        border-radius: 999px;
+        background: var(--coral);
+        transition:
+          background-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .project-link:hover,
+      .project-link:focus-visible {
+        background: var(--coral-hover);
+        transform: translateY(-2px);
+      }
+
+      /* =========================================================
+       10. CONTACT & FOOTER (KUCING TIDUR)
+       ========================================================= */
+      .contact-box {
+        background: var(--card-bg);
+        border: 1px solid var(--border-soft);
+        border-radius: var(--radius-card);
+        padding: 36px 28px;
+        box-shadow: var(--shadow-soft);
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto;
+      }
+
+      .contact-box p {
+        color: var(--text-muted);
+        margin-bottom: 24px;
+      }
+
+      .contact-form {
+        text-align: left;
+        margin-bottom: 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .form-group label {
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--text-dark);
+      }
+
+      .form-group input,
+      .form-group textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1.5px solid var(--border-soft);
+        background: #ffffff;
+        color: var(--text-dark);
+        font-family: inherit;
+        font-size: 0.95rem;
+        transition:
+          border-color 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: var(--ocean-mid);
+        box-shadow: 0 0 0 3px rgba(29, 122, 156, 0.18);
+      }
+
+      .form-group input.is-invalid,
+      .form-group textarea.is-invalid {
+        border-color: #c53030;
+      }
+
+      .field-error {
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: #c53030;
+        min-height: 1.1em;
+      }
+
+      .contact-submit {
+        align-self: flex-start;
+      }
+
+      html[data-theme="dark"] .form-group input,
+      html[data-theme="dark"] .form-group textarea {
+        background: #0a2034;
+        border-color: var(--border-soft);
+        color: #eaf4f7;
+      }
+
+      html[data-theme="dark"] .field-error {
+        color: #fca5a5;
+      }
+
+      .contact-actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 22px;
+        border-radius: 999px;
+        border: 2px solid var(--ocean-deep);
+        color: var(--ocean-deep);
+        font-weight: 700;
+        font-size: 0.95rem;
+        background: #ffffff;
+        transition:
+          background-color 0.2s ease,
+          color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .btn-secondary:hover,
+      .btn-secondary:focus-visible {
+        background: var(--ocean-deep);
+        color: #ffffff;
+        transform: translateY(-2px);
+      }
+
+      .footer {
+        position: relative;
+        background: var(--ocean-deep);
+        color: rgba(255, 255, 255, 0.88);
+        padding: 28px 0;
+        font-size: 0.9rem;
+      }
+
+      .footer-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .footer-cat {
+        width: 72px;
+        height: 38px;
+        flex-shrink: 0;
+      }
+
+      /* =========================================================
+       12. RESPONSIF LAYAR HP (MAX 768PX)
+       ========================================================= */
+      @media (max-width: 768px) {
+        .nav-toggle {
+          display: inline-flex;
+        }
+
+        .nav-links {
+          display: none;
+          position: absolute;
+          top: 68px;
+          left: 0;
+          right: 0;
+          background: var(--ocean-deep);
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 16px 20px 22px;
+          gap: 12px;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+        }
+
+        .nav-links.is-open {
+          display: flex;
+        }
+
+        .hero {
+          min-height: auto;
+          padding: 44px 0 115px;
+        }
+
+        .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 32px;
+          text-align: center;
+        }
+
+        .hero-photo-wrap {
+          order: -1;
+          max-width: 240px;
+        }
+
+        .hero-tagline {
+          margin-left: auto;
+          margin-right: auto;
+        }
+
+        .hero-cat {
+          width: 56px;
+          height: 64px;
+          right: -8px;
+        }
+
+        .skills-grid,
+        .cert-grid,
+        .cert-stacks-row,
+        .cert-stacks-row.has-open,
+        .projects-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .section {
+          padding: 56px 0;
+        }
+
+        .about-box,
+        .skill-card,
+        .timeline-item,
+        .project-card,
+        .contact-box {
+          padding: 22px 18px;
+        }
+
+        .footer-inner {
+          justify-content: center;
+          text-align: center;
+        }
+      }
+
+      /* =========================================================
+       13. MATIKAN ANIMASI UNTUK PREFERS-REDUCED-MOTION
+       ========================================================= */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        .bubble,
+        .wave-layer-1,
+        .wave-layer-2,
+        .wave-layer-3,
+        .cert-expanded-stage.is-open .cert-card {
+          animation: none !important;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Definisi SVG Clip-Path untuk Bingkai Foto (Lengkung di atas, ombak di bawah) -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <clipPath id="archWaveClip" clipPathUnits="objectBoundingBox">
+          <path
+            d="M 0.03,0.40 A 0.47,0.38 0 0,1 0.97,0.40 L 0.97,0.91 Q 0.74,0.99 0.50,0.92 Q 0.26,0.85 0.03,0.93 Z"
+          />
+        </clipPath>
+      </defs>
+    </svg>
+
+    <!-- =======================================================
+       MENU NAVIGASI (MENEMPEL DI ATAS)
+       ======================================================= -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#hero" class="nav-brand">Nadhifatul Hilmy Ns</a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#organisasi">Organisasi</a></li>
+          <li><a href="#sertifikat">Sertifikat</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Aktifkan mode gelap"
+            aria-pressed="false"
+            title="Ganti tema terang/gelap"
+          >
+            <svg
+              id="themeIcon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            type="button"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="navLinks"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- =======================================================
+         HERO SECTION
+         ======================================================= -->
+      <section class="hero" id="hero">
+        <!-- Gelembung air kecil -->
+        <div class="bubbles" aria-hidden="true">
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+          <span class="bubble"></span>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-role"
+              >Mahasiswa Sistem Informasi | Aspiring Junior Web Developer</span
+            >
+            <h1 class="hero-title">Nadhifatul Hilmy Ns</h1>
+            <p class="hero-tagline">
+              "Belum bisa hari ini, bukan berarti selamanya."
+            </p>
+            <a href="#projects" class="btn-primary">
+              Lihat Project
+              <span aria-hidden="true">&darr;</span>
+            </a>
+          </div>
+
+          <div class="hero-photo-wrap">
+            <div class="photo-frame">
+              <div class="photo-clipped">
+                <!-- TARUH FOTO DI SINI: foto/profil.jpg, ganti avatar ini -->
+                <img
+                  src="foto/profil.jpg"
+                  alt="Foto profil Nadhifatul Hilmy Ns"
+                  onerror="
+                    this.hidden = true;
+                    this.nextElementSibling.removeAttribute('hidden');
+                  "
+                />
+                <svg
+                  class="avatar-fallback"
+                  viewBox="0 0 200 250"
+                  preserveAspectRatio="xMidYMid slice"
+                  hidden
+                  aria-hidden="true"
+                >
+                  <rect width="200" height="250" fill="#A8DADC" />
+                  <circle cx="100" cy="94" r="38" fill="#DCEBEF" />
+                  <path
+                    d="M 30 250 C 30 185, 62 152, 100 152 C 138 152, 170 185, 170 250 Z"
+                    fill="#DCEBEF"
+                  />
+                </svg>
+              </div>
+
+              <!-- Garis tepi biru laut dua lapis -->
+              <svg
+                class="photo-frame-borders"
+                viewBox="0 0 100 125"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M 4,50 A 46,45 0 0,1 96,50 L 96,113 Q 73,123 50,114 Q 27,105 4,115 Z"
+                  fill="none"
+                  stroke="#A8DADC"
+                  stroke-width="2"
+                />
+                <path
+                  d="M 1.5,50 A 48.5,47.5 0 0,1 98.5,50 L 98.5,115 Q 74,125.5 50,116.5 Q 26,107.5 1.5,117.5 Z"
+                  fill="none"
+                  stroke="#FFFFFF"
+                  stroke-opacity="0.6"
+                  stroke-width="1.2"
+                />
+              </svg>
+            </div>
+
+            <!-- Kucing siluet duduk di tepi bingkai foto dengan ekor menjuntai -->
+            <svg class="hero-cat" viewBox="0 0 80 90" aria-hidden="true">
+              <!-- Ekor menjuntai ke bawah -->
+              <path
+                d="M 52 54 C 66 56, 70 72, 58 84 C 54 88, 49 85, 52 80 C 60 72, 58 62, 50 60 Z"
+                fill="#07283F"
+              />
+              <!-- Badan kucing duduk -->
+              <path
+                d="M 28 60 C 26 44, 34 34, 43 34 C 52 34, 56 45, 54 60 Z"
+                fill="#07283F"
+              />
+              <!-- Kepala & telinga -->
+              <circle cx="40" cy="25" r="11" fill="#07283F" />
+              <polygon points="31,20 33,8 39,16" fill="#07283F" />
+              <polygon points="41,16 47,8 49,20" fill="#07283F" />
+              <!-- Mata kecil lucu -->
+              <circle cx="36" cy="24" r="1.4" fill="#A8DADC" />
+              <circle cx="44" cy="24" r="1.4" fill="#A8DADC" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Tiga Lapis Ombak SVG (#A8DADC, #CDE9EC, #F8F5EE) -->
+        <div class="hero-waves" aria-hidden="true">
+          <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path
+              class="wave-layer-1"
+              fill="#A8DADC"
+              d="M0,46 C220,90 440,8 720,48 C1000,88 1220,16 1440,52 L1440,120 L0,120 Z"
+            />
+            <path
+              class="wave-layer-2"
+              fill="#CDE9EC"
+              d="M0,68 C260,26 520,100 800,62 C1080,24 1280,84 1440,66 L1440,120 L0,120 Z"
+            />
+            <path
+              class="wave-layer-3"
+              fill="#F8F5EE"
+              d="M0,88 C300,62 560,112 860,84 C1120,60 1300,98 1440,86 L1440,120 L0,120 Z"
+            />
+          </svg>
+        </div>
+      </section>
+
+      <!-- =======================================================
+         ABOUT SECTION (PUTIH PASIR)
+         ======================================================= -->
+      <section class="section section-sand" id="about">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Tentang Saya</h2>
+            <p class="section-subtitle">
+              Perkenalan singkat dan latar belakang saya
+            </p>
+          </div>
+
+          <div class="about-box">
+            <p>
+              Saya Nadhifatul Hilmy Ns, mahasiswa Sistem Informasi yang berfokus
+              menyiapkan diri untuk berkarier sebagai Junior Web Developer.
+            </p>
+            <p>
+              Di kampus, saya aktif di Unit Kegiatan Mahasiswa Android Developer
+              Community (ADCOM) sebagai Anggota &amp; Divisi Media Publikasi dan
+              Komunikasi, sekaligus mendukung perancangan UI/UX design serta
+              pengembangan Front-End dan Back-End aplikasi Android.
+            </p>
+            <p>
+              Sebelumnya, saya juga aktif di Ekstrakurikuler Broadcasting pada
+              Divisi Editing dan terus belajar melalui berbagai pelatihan,
+              kursus, serta proyek web yang saya bangun.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pemisah Garis Ombak (Putih Pasir ke Biru Muda) -->
+      <div class="wave-divider section-sand" aria-hidden="true">
+        <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+          <path
+            fill="#EBF5F7"
+            d="M0,24 C360,52 720,0 1080,26 C1260,38 1360,30 1440,22 L1440,50 L0,50 Z"
+          />
+        </svg>
+      </div>
+
+      <!-- =======================================================
+         SKILLS SECTION (BIRU MUDA)
+         ======================================================= -->
+      <section class="section section-blue" id="skills">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">
+              Kemampuan teknis dan nonteknis yang saya miliki
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h3>Hard Skill</h3>
+              <ul class="tag-list">
+                <li class="tag-item tag-hard">Microsoft Excel</li>
+                <li class="tag-item tag-hard">Desain Grafis</li>
+                <li class="tag-item tag-hard">Dasar Pemrograman</li>
+              </ul>
+            </div>
+
+            <div class="skill-card">
+              <h3>Soft Skill</h3>
+              <ul class="tag-list">
+                <li class="tag-item tag-soft">Ketelitian</li>
+                <li class="tag-item tag-soft">Adaptabilitas</li>
+                <li class="tag-item tag-soft">Kerja Sama Tim</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pemisah Garis Ombak (Biru Muda ke Putih Pasir) -->
+      <div class="wave-divider section-blue" aria-hidden="true">
+        <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+          <path
+            fill="#F8F5EE"
+            d="M0,20 C320,48 680,2 1040,28 C1240,42 1360,26 1440,18 L1440,50 L0,50 Z"
+          />
+        </svg>
+      </div>
+
+      <!-- =======================================================
+         ORGANISASI SECTION (TIMELINE - PUTIH PASIR)
+         ======================================================= -->
+      <section class="section section-sand" id="organisasi">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Organisasi</h2>
+            <p class="section-subtitle">
+              Pengalaman berorganisasi dan kontribusi tim
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-period">2025 - saat ini</span>
+              <h3>
+                Unit Kegiatan Mahasiswa Android Developer Community (ADCOM)
+              </h3>
+              <p class="timeline-role">
+                Anggota &amp; Divisi Media Publikasi dan Komunikasi
+              </p>
+              <ul class="timeline-list">
+                <li>
+                  Berfokus pada perancangan UI/UX design serta mendukung
+                  pengembangan Front-End/Back-End aplikasi Android.
+                </li>
+                <li>
+                  Mengelola dokumentasi visual kegiatan dan membuat materi
+                  publikasi visual (poster/pamflet).
+                </li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <span class="timeline-period">2023 - 2024</span>
+              <h3>Ekstrakurikuler Broadcasting</h3>
+              <p class="timeline-role">Divisi Editing</p>
+              <ul class="timeline-list">
+                <li>
+                  Aktif membuat poster/pamflet harian serta berpartisipasi dalam
+                  produksi short film tahunan.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pemisah Garis Ombak (Putih Pasir ke Biru Muda) -->
+      <div class="wave-divider section-sand" aria-hidden="true">
+        <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+          <path
+            fill="#EBF5F7"
+            d="M0,26 C340,2 700,48 1060,22 C1260,8 1360,24 1440,30 L1440,50 L0,50 Z"
+          />
+        </svg>
+      </div>
+
+      <!-- =======================================================
+         SERTIFIKAT & PELATIHAN SECTION (3 KELOMPOK - BIRU MUDA)
+         ======================================================= -->
+      <section class="section section-blue" id="sertifikat">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Sertifikat &amp; Pelatihan</h2>
+            <p class="section-subtitle">
+              Pilih salah satu tumpukan untuk melihat daftar sertifikat
+            </p>
+          </div>
+
+          <!-- Area Grid Terbuka di Atas -->
+          <div
+            class="cert-expanded-stage"
+            id="certExpandedStage"
+            aria-live="polite"
+          >
+            <div class="cert-expanded-header">
+              <h3 class="cert-group-title" id="certExpandedTitle"></h3>
+              <button type="button" class="cert-close-btn" id="certCloseBtn">
+                Tutup &times;
+              </button>
+            </div>
+            <div class="cert-grid" id="certExpandedGrid"></div>
+          </div>
+
+          <!-- 3 Tumpukan Kartu Berjejer -->
+          <div class="cert-stacks-row" id="certStacksRow">
+            <button
+              type="button"
+              class="cert-stack-btn"
+              data-group="A"
+              aria-expanded="false"
+            >
+              <div class="cert-stack-face">
+                <span class="cert-stack-count">3 Sertifikat</span>
+                <span class="cert-stack-name">Bootcamp &amp; Pelatihan</span>
+                <span class="cert-stack-hint">Klik untuk membuka &rarr;</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="cert-stack-btn"
+              data-group="B"
+              aria-expanded="false"
+            >
+              <div class="cert-stack-face">
+                <span class="cert-stack-count">5 Sertifikat</span>
+                <span class="cert-stack-name"
+                  >Kursus (Certificate of Completion)</span
+                >
+                <span class="cert-stack-hint">Klik untuk membuka &rarr;</span>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              class="cert-stack-btn"
+              data-group="C"
+              aria-expanded="false"
+            >
+              <div class="cert-stack-face">
+                <span class="cert-stack-count">1 Sertifikat</span>
+                <span class="cert-stack-name">Seminar &amp; Event</span>
+                <span class="cert-stack-hint">Klik untuk membuka &rarr;</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Sumber Data Kartu Sertifikat (Disimpan di DOM agar data & fallback tetap utuh) -->
+          <div id="certSourceGroups" hidden>
+            <!-- Kelompok A: Bootcamp & Pelatihan -->
+            <div
+              class="cert-group"
+              data-group-source="A"
+              data-group-title="Bootcamp &amp; Pelatihan"
+            >
+              <div class="cert-grid">
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>
+                      Data Analyst using Excel, SQL, Python, dan Google Looker
+                      Studio
+                    </h4>
+                    <p class="cert-meta">Karirnex &bull; November 2026</p>
+                    <p class="cert-note">
+                      Predikat Expert &bull; Berlaku sampai 15 November 2027
+                    </p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/1y4PN1BAgK1TN3_NpM-wPntkSX_oreOtP/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>Intensive Bootcamp Microsoft Excel (3 minggu)</h4>
+                    <p class="cert-meta">Karirnex &bull; Juni 2026</p>
+                    <p class="cert-note">Level Expert</p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/1m0bTx9fX4uMX0aYyNWPHswYyfTTliMMj/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>
+                      Intro to Software Engineering (Coding Camp 1 minggu)
+                    </h4>
+                    <p class="cert-meta">RevoU &bull; 12 Desember 2025</p>
+                    <p class="cert-note">Sertifikat Kehadiran</p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/1wQxWeNQc8wPW7IABX-YllpfZgP2rT0q-/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Kelompok B: Kursus (Certificate of Completion) -->
+            <div
+              class="cert-group"
+              data-group-source="B"
+              data-group-title="Kursus (Certificate of Completion)"
+            >
+              <div class="cert-grid">
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>Data Science Essentials with Python</h4>
+                    <p class="cert-meta">
+                      Cisco Networking Academy &bull; 3 Desember 2026
+                    </p>
+                    <p class="cert-note">Certificate of Completion</p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/1U0xrADDpZW_yVR8WtICcSj0K9PqWK9Wl/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>CCNA: Introduction to Networks</h4>
+                    <p class="cert-meta">
+                      Cisco Networking Academy &bull; 16 September 2026
+                    </p>
+                    <p class="cert-note">Certificate of Completion</p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/1e5uCLUMfbzoahWh8GO_v6FZNKU_JiXhi/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>Python Essentials 1</h4>
+                    <p class="cert-meta">
+                      Cisco Networking Academy &bull; 13 Agustus 2026
+                    </p>
+                    <p class="cert-note">Certificate of Completion</p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/1dy5tyBpbJZDqFgtVtQAFX6_93uRxulNw/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>Python Essentials 2</h4>
+                    <p class="cert-meta">
+                      Cisco Networking Academy &bull; 19 Juli 2026
+                    </p>
+                    <p class="cert-note">Certificate of Completion</p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/1NDjLqLMzZcX7j0Ri-TI7HUl8IJrTC1qT/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>HCIA-AI V4.0 Course</h4>
+                    <p class="cert-meta">
+                      Huawei ICT Academy &bull; 17 November 2025
+                    </p>
+                    <p class="cert-note">Certificate of Completion</p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/1ZHz9Wc8abOUyj88p9iCYoBctnP-i7Bsy/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Kelompok C: Seminar & Event -->
+            <div
+              class="cert-group"
+              data-group-source="C"
+              data-group-title="Seminar &amp; Event"
+            >
+              <div class="cert-grid">
+                <article class="cert-card">
+                  <div class="cert-body">
+                    <h4>Data Series 20.0</h4>
+                    <p class="cert-meta">
+                      Dibimbing &bull; 24&ndash;26 November 2026
+                    </p>
+                    <p class="cert-note">Sertifikat Partisipasi</p>
+                    <!-- TARUH LINK DRIVE DI SINI -->
+                    <a
+                      href="https://drive.google.com/file/d/18x_WS6-waaYR16i0BUy36F4WrAuJT2_H/view"
+                      class="cert-link-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Lihat Sertifikat</a
+                    >
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pemisah Garis Ombak (Biru Muda ke Putih Pasir) -->
+      <div class="wave-divider section-blue" aria-hidden="true">
+        <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+          <path
+            fill="#F8F5EE"
+            d="M0,22 C360,50 740,0 1100,28 C1260,40 1360,26 1440,20 L1440,50 L0,50 Z"
+          />
+        </svg>
+      </div>
+
+      <!-- =======================================================
+         PROJECTS SECTION (4 KARTU DARI ARRAY JS - PUTIH PASIR)
+         ======================================================= -->
+      <section class="section section-sand" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">
+              Karya dan latihan pengembangan aplikasi web
+            </p>
+          </div>
+
+          <div class="projects-grid" id="projectsContainer"></div>
+        </div>
+      </section>
+
+      <!-- Pemisah Garis Ombak (Putih Pasir ke Biru Muda) -->
+      <div class="wave-divider section-sand" aria-hidden="true">
+        <svg viewBox="0 0 1440 50" preserveAspectRatio="none">
+          <path
+            fill="#EBF5F7"
+            d="M0,24 C360,4 720,48 1080,22 C1260,10 1360,26 1440,30 L1440,50 L0,50 Z"
+          />
+        </svg>
+      </div>
+
+      <!-- =======================================================
+         CONTACT SECTION (BIRU MUDA)
+         ======================================================= -->
+      <section class="section section-blue" id="contact">
+        <div class="container">
+          <div class="contact-box">
+            <h2 class="section-title">Mari Terhubung</h2>
+            <p>
+              Terima kasih telah meluangkan waktu melihat CV dan portofolio
+              saya. Silakan kirim pesan langsung lewat form di bawah ini atau
+              hubungi melalui tautan tersedia.
+            </p>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contactName">Nama</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="nama"
+                  placeholder="Masukkan nama Anda"
+                />
+                <span
+                  class="field-error"
+                  id="nameError"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Pesan</label>
+                <textarea
+                  id="contactMessage"
+                  name="pesan"
+                  rows="3"
+                  placeholder="Tulis pesan Anda"
+                ></textarea>
+                <span
+                  class="field-error"
+                  id="messageError"
+                  aria-live="polite"
+                ></span>
+              </div>
+
+              <button type="submit" class="btn-primary contact-submit">
+                Kirim
+              </button>
+            </form>
+
+            <div class="contact-actions">
+              <a
+                href="https://wa.me/6283831525841"
+                class="btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Chat via WhatsApp
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/nadhifatul-hilmy-ns/"
+                class="btn-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+
+              <a
+                href="https://github.com/ndhfpa"
+                class="btn-secondary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =======================================================
+       FOOTER (KUCING SILUET TIDUR)
+       ======================================================= -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; 2026 Nadhifatul Hilmy Ns. Dibuat dengan tenang di tepi ombak.
+        </p>
+
+        <!-- Kucing siluet tidur di footer -->
+        <svg class="footer-cat" viewBox="0 0 96 48" aria-hidden="true">
+          <!-- Badan kucing meringkuk tidur -->
+          <path
+            d="M 18 38 C 14 24, 30 14, 50 16 C 64 17, 74 25, 72 36 C 72 40, 20 42, 18 38 Z"
+            fill="#A8DADC"
+          />
+          <!-- Kepala & telinga -->
+          <circle cx="28" cy="27" r="9.5" fill="#A8DADC" />
+          <polygon points="21,21 22,12 28,18" fill="#A8DADC" />
+          <polygon points="29,18 35,12 36,21" fill="#A8DADC" />
+          <!-- Ekor melingkar -->
+          <path
+            d="M 70 35 C 82 35, 86 24, 78 21 C 74 19, 71 23, 75 26 C 79 28, 76 31, 69 31 Z"
+            fill="#A8DADC"
+          />
+          <!-- Mata terpejam -->
+          <path
+            d="M 24 27 Q 26 29 28 27"
+            fill="none"
+            stroke="#0B3C5D"
+            stroke-width="1.4"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+    </footer>
+
+    <!-- =======================================================
+       JAVASCRIPT: TEMA, MENU HP, SERTIFIKAT, PROJECTS, CONTACT
+       ======================================================= -->
+    <script>
+      // 0. Dark Mode Toggle (Laut Malam) dengan localStorage
+      const themeToggle = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const moonIcon =
+        '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />';
+      const sunIcon =
+        '<circle cx="12" cy="12" r="5" /><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />';
+
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+        themeToggle.setAttribute("aria-pressed", String(isDark));
+        themeToggle.setAttribute(
+          "aria-label",
+          isDark ? "Aktifkan mode terang" : "Aktifkan mode gelap",
+        );
+        themeIcon.innerHTML = isDark ? sunIcon : moonIcon;
+      }
+
+      const savedTheme = localStorage.getItem("theme") || "light";
+      applyTheme(savedTheme);
+
+      themeToggle.addEventListener("click", () => {
+        const currentTheme =
+          document.documentElement.getAttribute("data-theme");
+        const nextTheme = currentTheme === "dark" ? "light" : "dark";
+        localStorage.setItem("theme", nextTheme);
+        applyTheme(nextTheme);
+      });
+
+      // 1. Toggle Menu Navigasi di HP
+      const navToggle = document.getElementById("navToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      navToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // 2. Pastikan Avatar Tampil Jika Foto Profil Belum Ada (untuk kasus cache/load awal)
+      const profilImg = document.querySelector(".photo-clipped img");
+      if (profilImg && profilImg.complete && profilImg.naturalWidth === 0) {
+        profilImg.hidden = true;
+        if (profilImg.nextElementSibling) {
+          profilImg.nextElementSibling.removeAttribute("hidden");
+        }
+      }
+
+      // 3. Tombol Link Sertifikat (Nonaktif Jika Masih "#" atau Kosong)
+      document.querySelectorAll(".cert-link-btn").forEach((btn) => {
+        const link = (btn.getAttribute("href") || "").trim();
+        if (!link || link === "#") {
+          btn.classList.add("is-disabled");
+          btn.setAttribute("aria-disabled", "true");
+          btn.setAttribute("tabindex", "-1");
+          btn.textContent = "Link segera ditambahkan";
+        }
+      });
+
+      // 4. Tumpukan Kartu Sertifikat Beranimasi
+      const certExpandedStage = document.getElementById("certExpandedStage");
+      const certExpandedTitle = document.getElementById("certExpandedTitle");
+      const certExpandedGrid = document.getElementById("certExpandedGrid");
+      const certCloseBtn = document.getElementById("certCloseBtn");
+      const certStacksRow = document.getElementById("certStacksRow");
+      const certStackBtns = document.querySelectorAll(".cert-stack-btn");
+      const certSectionTitle = document.querySelector(
+        "#sertifikat .section-title",
+      );
+      let activeCertGroup = null;
+
+      function returnCardsToSource(groupKey) {
+        if (!groupKey) return;
+        const sourceGrid = document.querySelector(
+          `[data-group-source="${groupKey}"] .cert-grid`,
+        );
+        if (!sourceGrid) return;
+        while (certExpandedGrid.firstElementChild) {
+          const card = certExpandedGrid.firstElementChild;
+          card.style.animationDelay = "";
+          sourceGrid.appendChild(card);
+        }
+      }
+
+      function openCertGroup(groupKey) {
+        const sourceGroup = document.querySelector(
+          `[data-group-source="${groupKey}"]`,
+        );
+        if (!sourceGroup) return;
+
+        // Jika sudah ada kelompok yang terbuka, kembalikan dulu kartunya
+        if (activeCertGroup && activeCertGroup !== groupKey) {
+          returnCardsToSource(activeCertGroup);
+        }
+
+        const sourceGrid = sourceGroup.querySelector(".cert-grid");
+        certExpandedTitle.textContent =
+          sourceGroup.getAttribute("data-group-title");
+
+        Array.from(sourceGrid.children).forEach((card, index) => {
+          card.style.animationDelay = `${index * 60}ms`;
+          certExpandedGrid.appendChild(card);
+        });
+
+        activeCertGroup = groupKey;
+        certStacksRow.classList.add("has-open");
+
+        certStackBtns.forEach((btn) => {
+          const isCurrent = btn.getAttribute("data-group") === groupKey;
+          btn.hidden = isCurrent;
+          btn.setAttribute("aria-expanded", String(isCurrent));
+        });
+
+        certExpandedStage.classList.add("is-open");
+      }
+
+      function closeCertGroup() {
+        if (!activeCertGroup) return;
+        certExpandedStage.classList.remove("is-open");
+
+        // Tunggu sedikit atau kembalikan langsung jika reduced motion
+        const prefersReduced = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        const delay = prefersReduced ? 0 : 250;
+
+        const closingKey = activeCertGroup;
+        activeCertGroup = null;
+        certStacksRow.classList.remove("has-open");
+
+        certStackBtns.forEach((btn) => {
+          btn.hidden = false;
+          btn.setAttribute("aria-expanded", "false");
+        });
+
+        setTimeout(() => {
+          if (!activeCertGroup) {
+            returnCardsToSource(closingKey);
+          }
+        }, delay);
+      }
+
+      certStackBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const groupKey = btn.getAttribute("data-group");
+          openCertGroup(groupKey);
+        });
+      });
+
+      certCloseBtn.addEventListener("click", () => {
+        const prevKey = activeCertGroup;
+        const prefersReduced = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        closeCertGroup();
+
+        if (prevKey) {
+          const prevBtn = document.querySelector(
+            `.cert-stack-btn[data-group="${prevKey}"]`,
+          );
+          if (prevBtn) prevBtn.focus({ preventScroll: true });
+        }
+
+        setTimeout(
+          () => {
+            if (certSectionTitle) {
+              certSectionTitle.scrollIntoView({
+                behavior: prefersReduced ? "auto" : "smooth",
+                block: "start",
+              });
+            }
+          },
+          prefersReduced ? 0 : 500,
+        );
+      });
+
+      // 5. Data Projects dalam Array & 1 Fungsi renderCard
+      const projectsData = [
+        {
+          title: "ZubiPlan",
+          description:
+            "Aplikasi pengelola tugas harian untuk membantu pengguna mengatur dan memantau aktivitas.",
+          tech: [],
+          note: "AI-assisted Development (Vibe Coding)",
+          link: "https://zubiplan.lovable.app/",
+        },
+        {
+          title: "SafeHome",
+          description:
+            "Platform sistem informasi manajemen keamanan terpadu berbasis web untuk kawasan permukiman Perumnas Pesona Cirebon Regency.",
+          tech: [],
+          note: "AI-assisted Development (Vibe Coding)",
+          link: "https://ndhfpa.github.io/SafeHome/",
+        },
+        {
+          title: "Aplikasi Mutasi Kas Logistik",
+          description:
+            "Pencatatan transaksi debit dan kredit dengan saldo otomatis, validasi anti-minus, filter, pencarian, sortir data, dan penyimpanan LocalStorage.",
+          tech: ["HTML", "CSS", "JavaScript"],
+          note: "Dikerjakan dengan bantuan AI sebagian",
+          link: "https://github.com/ndhfpa/aplikasi-mutasi-kas-logistik",
+        },
+        {
+          title: "Scent of Nadoyyie",
+          description:
+            "Katalog parfum interaktif dengan pencarian, filter merek, label stok, dan pesan lewat WhatsApp.",
+          tech: ["React", "REST API"],
+          note: "Dibuat dengan bantuan AI, tampilan CSS saya periksa dan sesuaikan",
+          link: "katalog.html",
+        },
+      ];
+
+      function renderCard(project) {
+        const card = document.createElement("article");
+        card.className = "project-card";
+
+        const techHtml = project.tech.length
+          ? `<ul class="project-tech">${project.tech.map((item) => `<li>${item}</li>`).join("")}</ul>`
+          : "";
+
+        card.innerHTML = `
+        <h3>${project.title}</h3>
+        <p class="project-desc">${project.description}</p>
+        ${techHtml}
+        <p class="project-note"><strong>Keterangan:</strong> ${project.note}</p>
+        <a href="${project.link}" class="project-link">Buka Project &rarr;</a>
+      `;
+
+        return card;
+      }
+
+      const projectsContainer = document.getElementById("projectsContainer");
+      projectsData.forEach((project) => {
+        projectsContainer.appendChild(renderCard(project));
+      });
+
+      // 6. Form Contact ke WhatsApp
+      const contactForm = document.getElementById("contactForm");
+      const contactName = document.getElementById("contactName");
+      const contactMessage = document.getElementById("contactMessage");
+      const nameError = document.getElementById("nameError");
+      const messageError = document.getElementById("messageError");
+
+      contactName.addEventListener("input", () => {
+        nameError.textContent = "";
+        contactName.classList.remove("is-invalid");
+      });
+
+      contactMessage.addEventListener("input", () => {
+        messageError.textContent = "";
+        contactMessage.classList.remove("is-invalid");
+      });
+
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const nama = contactName.value.trim();
+        const pesan = contactMessage.value.trim();
+        let isValid = true;
+
+        if (!nama) {
+          nameError.textContent = "Nama tidak boleh kosong.";
+          contactName.classList.add("is-invalid");
+          isValid = false;
+        }
+
+        if (!pesan) {
+          messageError.textContent = "Pesan tidak boleh kosong.";
+          contactMessage.classList.add("is-invalid");
+          isValid = false;
+        }
+
+        if (!isValid) {
+          if (!nama) {
+            contactName.focus();
+          } else {
+            contactMessage.focus();
+          }
+          return;
+        }
+
+        const teks = `Halo, saya ${nama}. ${pesan}`;
+        const encodedTeks = encodeURIComponent(teks);
+        const waUrl = `https://wa.me/6283831525841?text=${encodedTeks}`;
+
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+      });
+    </script>
+  </body>
+</html>

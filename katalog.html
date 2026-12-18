@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scent of Nadoyyie — Katalog Parfum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background-color: #F7F5F0;
+      color: #2E2D2B;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px 48px;
+    }
+
+    .header {
+      margin-bottom: 16px;
+    }
+
+    .header h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: #5B7A8C;
+      letter-spacing: 0.01em;
+    }
+
+    .header p {
+      color: #2E2D2B;
+      margin-top: 6px;
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+
+    /* Grid responsif: 1 kolom di HP, otomatis bertambah di layar lebih lebar */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 560px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (min-width: 1140px) {
+      .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .product-grid--animated {
+      animation: fadeSlideUp 0.28s cubic-bezier(0.25, 0.8, 0.25, 1) both;
+    }
+
+    .card {
+      width: 100%;
+      min-width: 0;
+      background-color: #FFFFFF;
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 16px rgba(46, 45, 43, 0.05);
+      transition: transform 0.25s cubic-bezier(0.25, 0.8, 0.25, 1),
+        box-shadow 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(46, 45, 43, 0.09);
+    }
+
+    .card-image-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background-color: #D6E1E8;
+      overflow: hidden;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .card:hover .card-image {
+      transform: scale(1.03);
+    }
+
+    .card--out .card-image {
+      opacity: 0.6;
+    }
+
+    .card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 8px;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-brand {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #2E2D2B;
+      background-color: #D6E1E8;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .status-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .status-badge--ready {
+      background-color: #5B7A8C;
+      color: #F7F5F0;
+    }
+
+    .status-badge--preorder {
+      background-color: #D6E1E8;
+      color: #2E2D2B;
+    }
+
+    .status-badge--out {
+      background-color: #E5E3DD;
+      color: #6E6C68;
+    }
+
+    .status-note {
+      font-size: 0.8rem;
+      color: #2E2D2B;
+      opacity: 0.75;
+    }
+
+    .card-title {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #2E2D2B;
+      line-height: 1.25;
+    }
+
+    .card-price-wrap {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+
+    .card-price {
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      background-color: #5B7A8C;
+      color: #F7F5F0;
+    }
+
+    .card-price-note {
+      font-size: 0.75rem;
+      color: #2E2D2B;
+      opacity: 0.7;
+    }
+
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 44px;
+      margin-top: 10px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      background-color: #5B7A8C;
+      color: #F7F5F0;
+      transition: background-color 0.2s cubic-bezier(0.25, 0.8, 0.25, 1),
+        color 0.2s cubic-bezier(0.25, 0.8, 0.25, 1),
+        transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1),
+        box-shadow 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .whatsapp-btn:hover {
+      background-color: #4A6676;
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(91, 122, 140, 0.25);
+    }
+
+    .whatsapp-btn:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow: 0 2px 6px rgba(91, 122, 140, 0.18);
+    }
+
+    .whatsapp-btn--out {
+      background-color: #E5E3DD;
+      color: #2E2D2B;
+    }
+
+    .whatsapp-btn--out:hover {
+      background-color: #D8D4CC;
+      box-shadow: 0 6px 14px rgba(46, 45, 43, 0.12);
+    }
+
+    .whatsapp-btn--out:active {
+      box-shadow: 0 2px 6px rgba(46, 45, 43, 0.08);
+    }
+
+    .status-box {
+      background-color: #FFFFFF;
+      border-radius: 14px;
+      padding: 40px 20px;
+      text-align: center;
+      color: #2E2D2B;
+      box-shadow: 0 4px 16px rgba(46, 45, 43, 0.05);
+      animation: fadeSlideUp 0.25s cubic-bezier(0.25, 0.8, 0.25, 1) both;
+    }
+
+    .status-box.error {
+      background-color: #fef2f2;
+      color: #991b1b;
+    }
+
+    .retry-btn {
+      margin-top: 14px;
+      min-height: 44px;
+      padding: 10px 22px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #F7F5F0;
+      background-color: #5B7A8C;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .retry-btn:hover {
+      opacity: 0.9;
+    }
+
+    .controls {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: #F7F5F0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 12px 0 20px;
+    }
+
+    @media (min-width: 560px) {
+      .controls {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .search-input,
+    .brand-select {
+      width: 100%;
+      max-width: 100%;
+      min-height: 44px;
+      padding: 10px 14px;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1rem;
+      color: #2E2D2B;
+      background-color: #FFFFFF;
+      border: 1px solid #D6E1E8;
+      border-radius: 14px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .search-input {
+      flex: 1;
+    }
+
+    .brand-select {
+      cursor: pointer;
+    }
+
+    @media (min-width: 560px) {
+      .brand-select {
+        width: auto;
+        min-width: 190px;
+      }
+    }
+
+    .search-input:focus,
+    .brand-select:focus {
+      border-color: #5B7A8C;
+      box-shadow: 0 0 0 3px rgba(91, 122, 140, 0.15);
+    }
+
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React 18.3.1 UMD & Babel Standalone dari unpkg -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
+
+  <script type="text/babel">
+    const { useState, useEffect } = React;
+
+    const API_URL = "https://dummyjson.com/products/category/fragrances";
+    const USD_TO_IDR_RATE = 18000;
+
+    // Format harga dari USD ke Rupiah Indonesia tanpa desimal
+    const formatRupiah = (usdPrice) =>
+      new Intl.NumberFormat("id-ID", {
+        style: "currency",
+        currency: "IDR",
+        minimumFractionDigits: 0,
+        maximumFractionDigits: 0,
+      }).format(Math.round(usdPrice * USD_TO_IDR_RATE));
+
+    // Ambil nama merek secara aman jika ada produk tanpa merek
+    const getProductBrand = (product) =>
+      product.brand && product.brand.trim() ? product.brand.trim() : "Tanpa Merek";
+
+    // Tentukan status ketersediaan parfum: Ready Stock, Pre-Order, atau Stok Habis
+    const getAvailabilityInfo = (product) => {
+      const stock = Number(product.stock ?? 0);
+      if (stock <= 0 || product.availabilityStatus === "Out of Stock") {
+        return {
+          type: "out",
+          label: "Stok Habis",
+          note: "Persediaan sementara kosong",
+        };
+      }
+      if (stock <= 20 || product.availabilityStatus === "Low Stock") {
+        return {
+          type: "preorder",
+          label: "Pre-Order",
+          note: "Estimasi kirim 3-5 hari kerja",
+        };
+      }
+      return {
+        type: "ready",
+        label: "Ready Stock",
+        note: "Siap kirim hari ini",
+      };
+    };
+
+    // Komponen kartu untuk menampilkan 1 produk
+    function ProductCard({ product }) {
+      const statusInfo = getAvailabilityInfo(product);
+      const isOutOfStock = statusInfo.type === "out";
+
+      const whatsappMessage = isOutOfStock
+        ? `Halo Nadoyyie, kabari saya kalau ${product.title} sudah tersedia kembali, ya.`
+        : `Halo Nadoyyie, saya mau pesan ${product.title} (${statusInfo.label})`;
+      const whatsappUrl = `https://wa.me/6285721516063?text=${encodeURIComponent(
+        whatsappMessage
+      )}`;
+
+      return (
+        <article className={`card ${isOutOfStock ? "card--out" : ""}`}>
+          <div className="card-image-wrap">
+            <img
+              className="card-image"
+              src={product.thumbnail}
+              alt={product.title}
+              loading="lazy"
+            />
+          </div>
+          <div className="card-body">
+            <div className="card-meta">
+              <span className="card-brand">{getProductBrand(product)}</span>
+              <span className={`status-badge status-badge--${statusInfo.type}`}>
+                {statusInfo.label}
+              </span>
+            </div>
+            <h2 className="card-title">{product.title}</h2>
+            <p className="status-note">{statusInfo.note}</p>
+            <div className="card-price-wrap">
+              <p className="card-price">{formatRupiah(product.price)}</p>
+              <span className="card-price-note">Harga perkiraan</span>
+            </div>
+            <a
+              className={`whatsapp-btn ${isOutOfStock ? "whatsapp-btn--out" : ""}`}
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {isOutOfStock ? "Kabari saya kalau tersedia" : "Pesan lewat WhatsApp"}
+            </a>
+          </div>
+        </article>
+      );
+    }
+
+    function App() {
+      const [products, setProducts] = useState([]);
+      const [loading, setLoading] = useState(true);
+      const [error, setError] = useState(null);
+      const [searchQuery, setSearchQuery] = useState("");
+      const [selectedBrand, setSelectedBrand] = useState("all");
+
+      const loadProducts = async () => {
+        setLoading(true);
+        setError(null);
+
+        try {
+          const res = await fetch(API_URL);
+
+          // Pastikan respons HTTP sukses (status 200-299)
+          if (!res.ok) {
+            throw new Error(`Gagal memuat produk (HTTP ${res.status})`);
+          }
+
+          const data = await res.json();
+          const fetchedProducts = data.products || [];
+
+          // Contoh: ubah 1 produk yang sudah ada (produk terakhir) menjadi Stok Habis
+          const productsWithOutOfStockExample = fetchedProducts.map((item, index) =>
+            index === fetchedProducts.length - 1
+              ? { ...item, stock: 0, availabilityStatus: "Out of Stock" }
+              : item
+          );
+
+          setProducts(productsWithOutOfStockExample);
+        } catch (err) {
+          setError(err.message || "Terjadi kesalahan saat mengambil data.");
+        } finally {
+          setLoading(false);
+        }
+      };
+
+      // Jalankan fetch sekali saat komponen pertama kali muncul
+      useEffect(() => {
+        loadProducts();
+      }, []);
+
+      const brands = ["all", ...new Set(products.map(getProductBrand))];
+
+      const filteredProducts = products.filter((product) => {
+        const matchesTitle = (product.title || "")
+          .toLowerCase()
+          .includes(searchQuery.trim().toLowerCase());
+        const matchesBrand =
+          selectedBrand === "all" || getProductBrand(product) === selectedBrand;
+        return matchesTitle && matchesBrand;
+      });
+
+      return (
+        <main className="container">
+          <header className="header">
+            <h1>Scent of Nadoyyie</h1>
+            <p>
+              Temukan aroma khas yang mencerminkan karaktermu — menampilkan{" "}
+              {filteredProducts.length} varian parfum pilihan.
+            </p>
+          </header>
+
+          {!loading && !error && (
+            <section className="controls" aria-label="Pencarian dan Filter Merek">
+              <input
+                type="search"
+                className="search-input"
+                placeholder="Cari varian parfum..."
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                aria-label="Cari parfum berdasarkan nama"
+              />
+              <select
+                className="brand-select"
+                value={selectedBrand}
+                onChange={(e) => setSelectedBrand(e.target.value)}
+                aria-label="Filter berdasarkan merek"
+              >
+                {brands.map((brand) => (
+                  <option key={brand} value={brand}>
+                    {brand === "all" ? "Semua Merek" : brand}
+                  </option>
+                ))}
+              </select>
+            </section>
+          )}
+
+          {loading && (
+            <div className="status-box" role="status">
+              Sedang memuat daftar produk...
+            </div>
+          )}
+
+          {!loading && error && (
+            <div className="status-box error" role="alert">
+              <p>{error}</p>
+              <button className="retry-btn" onClick={loadProducts}>
+                Coba Lagi
+              </button>
+            </div>
+          )}
+
+          {!loading && !error && (
+            filteredProducts.length === 0 ? (
+              <div
+                key={`empty-${selectedBrand}-${searchQuery}`}
+                className="status-box"
+                role="status"
+              >
+                Produk tidak ditemukan
+              </div>
+            ) : (
+              <section
+                key={`${selectedBrand}-${searchQuery}`}
+                className="product-grid product-grid--animated"
+                aria-label="Daftar Produk"
+              >
+                {filteredProducts.map((product) => (
+                  <ProductCard key={product.id} product={product} />
+                ))}
+              </section>
+            )
+          )}
+        </main>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(<App />);
+  </script>
+</body>
+</html>
